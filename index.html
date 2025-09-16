@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- css link -->
+    <link rel="stylesheet" href="./style/style.css" />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <!-- tailwand link -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <title>Vineta</title>
+  </head>
+  <body>
+    <div class="top-hed md:h-10 h-5 bg-[#8f4a58] flex justify-between">
+      <div
+        class="ml-20 gap-2 md:flex icons-hed hidden cursor-pointer items-center text-xs text-white"
+      >
+        <i
+          class="fa-brands fa-facebook-f border rounded-full p-2 w-7 hover:text-red-400 hover:border-red-400"
+        ></i>
+        <i
+          class="fa-brands fa-instagram border rounded-full p-2 hover:text-red-400 hover:border-red-400"
+        ></i>
+        <i
+          class="fa-brands fa-x-twitter border rounded-full p-2 hover:text-red-400 hover:border-red-400"
+        ></i>
+        <i
+          class="fa-brands fa-snapchat border rounded-full p-2 hover:text-red-400 hover:border-red-400"
+        ></i>
+      </div>
+      <div class="rith-hed flex mr-10">
+        <select
+          class="bg-transparent cursor-pointer outline-0 hidden lg:flex text-gray-100"
+        >
+          <option class="text-black">English</option>
+          <option class="text-black">العربية</option>
+          <option class="text-black">简体中文</option>
+          <option class="text-black">Russian</option>
+        </select>
+        <select
+          class="mr-5 px-2 bg-transparent cursor-pointer hidden md:flex outline-0 text-gray-100"
+        >
+          <option class="text-black cursor-pointer">
+            United States (USD $)
+          </option>
+          <option class="text-black cursor-pointer">France (EUR €)</option>
+          <option class="text-black cursor-pointer">Germany (EUR €)</option>
+          <option class="text-black cursor-pointer">Vietnam (VND ₫)</option>
+        </select>
+      </div>
+    </div>
+
+    <div
+      class="hed border-b pb-5 px-5 flex items-center justify-between mt-5 lg:m-5"
+    >
+      <!-- زرار المينيو (للموبايل) -->
+      <div class="block lg:hidden">
+        <i class="fa-solid fa-bars text-2xl cursor-pointer"></i>
+      </div>
+
+      <!-- اللوجو -->
+      <a href="#" class="cursor-pointer">
+        <img src="./assets/imge/logo.svg" alt="Vineta" class="h-10" />
+      </a>
+
+      <!-- ديسكتوب: input -->
+      <form class="relative hidden lg:block">
+        <i
+          class="flex items-center justify-center w-20 fa-solid fa-magnifying-glass absolute right-2 top-1/2 -translate-y-1/2 text-white bg-black duration-300 ease-in-out hover:bg-red-400 cursor-pointer py-4 rounded-full"
+        ></i>
+        <input
+          type="text"
+          placeholder="search product"
+          class="w-96 pl-5 py-4 rounded-full border border-gray-300 hover:border-black duration-200 ease-in-out"
+        />
+      </form>
+
+      <!-- الايكونات -->
+      <div class="icons flex items-center gap-5">
+        <!-- موبايل: البحث -->
+        <div
+          class="block lg:hidden cursor-pointer hover:text-red-400 duration-200"
+        >
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+
+        <!-- أيكون الشنطة -->
+
+        <div
+          class="hidden lg:flex items-center gap-2 cursor-pointer text-xl hover:text-red-400 duration-200"
+        >
+          <i class="fa-regular fa-user"></i>
+          <span class="text-sm">Login</span>
+        </div>
+
+        <div
+          class="hidden lg:flex items-center gap-2 cursor-pointer text-xl hover:text-red-400 duration-200"
+        >
+          <i class="fa-regular fa-heart"></i>
+          <span class="text-sm"><a href="./wishlist.html">Wishlist</a></span>
+        </div>
+        <div
+          class="flex items-center cursor-pointer hover:text-red-400 text-xl duration-200 gap-2"
+        >
+          <i class="fa-brands fa-shopify"></i>
+          <span class="hidden lg:inline text-sm">cart</span>
+        </div>
+        <!-- أيكونات بتختفي في الموبايل -->
+      </div>
+    </div>
+
+    <nav>
+      <ul
+        class="hidden lg:flex justify-center items-center gap-5 font-semibold"
+      >
+        <li class="cursor-pointer duration-200 ease-in-out hover:text-red-400">
+          Home
+        </li>
+        <li class="cursor-pointer duration-200 ease-in-out hover:text-red-400">
+          shop
+        </li>
+        <li class="cursor-pointer duration-200 ease-in-out hover:text-red-400">
+          <a href="./proudct.html">products</a>
+        </li>
+        <li class="cursor-pointer duration-200 ease-in-out hover:text-red-400">
+          pages
+        </li>
+        <li class="cursor-pointer duration-200 ease-in-out hover:text-red-400">
+          Blog
+        </li>
+        <li class="cursor-pointer duration-200 ease-in-out hover:text-red-400">
+          Buy Theme!
+        </li>
+      </ul>
+    </nav>
+    <section class="grid grid-cols-1 md:grid-cols-2 lg:pt-5">
+      <!-- العمود بتاع الصورة -->
+      <div class="order-1 md:order-2">
+        <img
+          src="./assets/imge/slider-furniture-1.jpg"
+          alt=""
+          class="w-full h-full object-cover"
+        />
+      </div>
+
+      <!-- العمود بتاع اللون -->
+      <div
+        class="bg-[#ba9272] flex flex-col justify-center items-center p-10 order-2 md:order-1"
+      >
+        <h1
+          class="text-4xl lg:text-6xl font-semibold text-white leading-tight text-center"
+        >
+          Every Room <br />
+          Elevated
+        </h1>
+        <p class="text-white lg:mb-8 md:mb-8 text-lg text-center">
+          Don’t miss our new collection with deals...
+        </p>
+        <button
+          class="hover:border-red-400 duration-200 ease-in-out border text-white px-8 py-3 rounded-full hover:bg-red-400 hover:text-white"
+        >
+          Shop Collection
+        </button>
+      </div>
+    </section>
+
+    <section>
+      <div
+        class="boxs grid grid-cols-1 lg:grid-cols-3 md:grid-cols-2 h-60 mt-16 gap-4 lg:px-28 px-10"
+      >
+        <div
+          class="box border rounded-3xl gap-4 flex flex-col items-center justify-center text-black p-4"
+        >
+          <i class="fa-solid fa-box text-5xl mb-2"></i>
+          <h3 class="text-lg uppercase font-semibold">Free Shipping</h3>
+          <p class="text-sm">Enjoy free shipping on all orders</p>
+        </div>
+
+        <div
+          class="box hidden lg:flex border rounded-3xl gap-4 flex-col items-center justify-center text-black p-4"
+        >
+          <i class="fa-solid fa-arrow-rotate-left text-5xl mb-2"></i>
+          <h3 class="text-lg uppercase font-semibold">Free Returns</h3>
+          <p class="text-sm">Within 14 days for a return</p>
+        </div>
+        <div
+          class="box hidden md:flex border rounded-3xl gap-4 flex-col items-center justify-center text-black p-4"
+        >
+          <i class="fa-solid fa-check text-5xl mb-2"></i>
+          <h3 class="text-lg uppercase font-semibold">Support Online</h3>
+          <p class="text-sm">Outstanding premium support</p>
+        </div>
+      </div>
+    </section>
+    <section class="Picks">
+      <div
+        class="Picks-content pt-10 gap-4 px-16 lg:px-0 flex justify-center items-center flex-col"
+      >
+        <h2 class="text-4xl font-semibold">Top Picks You’ll Love</h2>
+        <p class="text-gray-600">
+          Explore our most popular pieces that customers can't get enough of
+        </p>
+      </div>
+
+      <!-- كل الكروت في جريد واحدة -->
+      <div
+        class="items-boxs grid grid-cols-2 lg:grid-cols-4 md:grid-cols-3 mt-10 gap-5 px-5 lg:px-14"
+      >
+        <!-- كرت 1 -->
+        <div class="flex flex-col">
+          <div
+            class="boxs-picks relative w-full h-full overflow-hidden cursor-pointer rounded-xl group"
+          >
+            <div
+              class="absolute top-2 right-2 flex flex-col items-center gap-2 z-20"
+            >
+              <button
+                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-0 rounded-full overflow-hidden"
+              >
+                <span
+                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full hover:bg-black hover:text-white"
+                >
+                  <i class="fa-regular fa-heart text-lg"></i>
+                </span>
+              </button>
+              <button
+                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-100 rounded-full overflow-hidden"
+              >
+                <span
+                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full hover:bg-black hover:text-white"
+                >
+                  <i class="fa-regular fa-eye text-lg"></i>
+                </span>
+              </button>
+              <button
+                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-200 rounded-full overflow-hidden"
+              >
+                <span
+                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full hover:bg-black hover:text-white"
+                >
+                  <i class="fa-regular fa-chart-bar text-lg"></i>
+                </span>
+              </button>
+              <button
+                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-300 rounded-full overflow-hidden"
+              >
+                <span
+                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full hover:bg-black hover:text-white"
+                >
+                  <i class="fa-solid fa-cart-shopping text-lg"></i>
+                </span>
+              </button>
+            </div>
+            <span
+              class="absolute z-20 top-2 left-2 bg-red-400 text-white text-sm font-bold px-3 py-1 rounded-full"
+              >20% off</span
+            >
+            <img
+              src="./assets/imge/nightstand-brown.jpg"
+              alt=""
+              class="w-full h-full object-cover object-center group-hover:opacity-0 transition-all duration-700 transform group-hover:scale-105"
+            />
+            <img
+              src="./assets/imge/nightstand-black.jpg"
+              alt=""
+              class="absolute inset-0 w-full h-full object-cover object-center opacity-0 group-hover:opacity-100 transition-all duration-700 transform group-hover:scale-105"
+            />
+          </div>
+
+          <div class="px-2">
+            <h2
+              class="font-semibold text-xl py-3 hover:text-red-400 duration-200 cursor-pointer"
+            >
+              Nook nightstand
+            </h2>
+            <span class="text-red-400 font-bold text-xl">$150.00</span>
+            <span class="font-semibold text-gray-500 line-through"
+              >$170.00</span
+            >
+            <div class="color-span py-3 flex gap-3">
+              <span
+                class="bg-[#b58e68] hover:scale-110 cursor-pointer rounded-full w-7 h-7 inline-block"
+              ></span>
+              <span
+                class="bg-black hover:scale-110 cursor-pointer rounded-full w-7 h-7 inline-block"
+              ></span>
+              <span
+                class="bg-[#784e39] hover:scale-110 cursor-pointer rounded-full w-7 h-7 inline-block"
+              ></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- كرت 2 -->
+        <div class="flex flex-col">
+          <div
+            class="relative w-full h-full overflow-hidden cursor-pointer rounded-xl group"
+          >
+            <div
+              class="absolute top-2 right-2 flex flex-col items-center gap-2 z-20"
+            >
+              <button
+                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-0 rounded-full overflow-hidden"
+              >
+                <span
+                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full hover:bg-black hover:text-white"
+                >
+                  <i class="fa-regular fa-heart text-lg"></i>
+                </span>
+              </button>
+              <button
+                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-100 rounded-full overflow-hidden"
+              >
+                <span
+                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full hover:bg-black hover:text-white"
+                >
+                  <i class="fa-regular fa-eye text-lg"></i>
+                </span>
+              </button>
+              <button
+                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-200 rounded-full overflow-hidden"
+              >
+                <span
+                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full hover:bg-black hover:text-white"
+                >
+                  <i class="fa-regular fa-chart-bar text-lg"></i>
+                </span>
+              </button>
+              <button
+                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-300 rounded-full overflow-hidden"
+              >
+                <span
+                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full hover:bg-black hover:text-white"
+                >
+                  <i class="fa-solid fa-cart-shopping text-lg"></i>
+                </span>
+              </button>
+            </div>
+            <span
+              class="absolute z-20 top-2 left-2 bg-[#a474ff] text-white text-sm font-bold px-3 py-1 rounded-full"
+              >Trending</span
+            >
+            <img
+              src="./assets/imge/talco-table-blue.jpg"
+              alt=""
+              class="w-full h-full object-cover object-center group-hover:opacity-0 transition-all duration-700 transform group-hover:scale-105"
+            />
+            <img
+              src="./assets/imge/talco-table-darkpink.jpg"
+              alt=""
+              class="absolute inset-0 w-full h-full object-cover object-center opacity-0 group-hover:opacity-100 transition-all duration-700 transform group-hover:scale-105"
+            />
+          </div>
+
+          <div class="px-2">
+            <h2
+              class="font-semibold text-xl py-3 hover:text-red-400 duration-200 cursor-pointer"
+            >
+              Talco Coffee Table
+            </h2>
+            <span class="text-red-400 font-bold text-xl">$130</span>
+            <div class="color-span py-3 flex gap-3">
+              <span
+                class="bg-[#4597a4] hover:scale-110 cursor-pointer rounded-full w-7 h-7 inline-block"
+              ></span>
+              <span
+                class="bg-[#c3466d] hover:scale-110 cursor-pointer rounded-full w-7 h-7 inline-block"
+              ></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- كرت 3 -->
+        <div class="flex-col md:flex hidden">
+          <div
+            class="relative w-full h-full overflow-hidden cursor-pointer rounded-xl group"
+          >
+            <div
+              class="absolute top-2 right-2 flex flex-col items-center gap-2 z-20"
+            >
+              <button
+                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-0 rounded-full overflow-hidden"
+              >
+                <span
+                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full hover:bg-black hover:text-white"
+                >
+                  <i class="fa-regular fa-heart text-lg"></i>
+                </span>
+              </button>
+              <button
+                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-100 rounded-full overflow-hidden"
+              >
+                <span
+                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full hover:bg-black hover:text-white"
+                >
+                  <i class="fa-regular fa-eye text-lg"></i>
+                </span>
+              </button>
+              <button
+                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-200 rounded-full overflow-hidden"
+              >
+                <span
+                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full hover:bg-black hover:text-white"
+                >
+                  <i class="fa-regular fa-chart-bar text-lg"></i>
+                </span>
+              </button>
+              <button
+                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-300 rounded-full overflow-hidden"
+              >
+                <span
+                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full hover:bg-black hover:text-white"
+                >
+                  <i class="fa-solid fa-cart-shopping text-lg"></i>
+                </span>
+              </button>
+            </div>
+            <img
+              src="./assets/imge/porcini-table.jpg"
+              alt=""
+              class="w-full h-full object-cover object-center group-hover:opacity-0 transition-all duration-700 transform group-hover:scale-105"
+            />
+            <img
+              src="./assets/imge/porcini-table-brown.jpg"
+              alt=""
+              class="absolute inset-0 w-full h-full object-cover object-center opacity-0 group-hover:opacity-100 transition-all duration-700 transform group-hover:scale-105"
+            />
+          </div>
+
+          <div class="px-2">
+            <h2
+              class="font-semibold text-xl py-3 hover:text-red-400 duration-200 cursor-pointer"
+            >
+              Porcini Coffee Table
+            </h2>
+            <span class="text-red-400 text-xl font-bold">$120</span>
+            <span class="font-semibold text-gray-500 line-through"
+              >$170.00</span
+            >
+            <div class="color-span py-3 flex gap-3">
+              <span
+                class="bg-[#e3d7c6] hover:scale-110 cursor-pointer rounded-full w-7 h-7 inline-block"
+              ></span>
+              <span
+                class="bg-[#b58e68] hover:scale-110 cursor-pointer rounded-full w-7 h-7 inline-block"
+              ></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- كرت 4 -->
+        <div class="flex-col lg:flex hidden">
+          <div
+            class="boxs-picks w-full h-full overflow-hidden relative group cursor-pointer rounded-xl"
+          >
+            <div
+              class="absolute top-2 right-2 flex flex-col items-center gap-2 z-20"
+            >
+              <button
+                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-0 rounded-full overflow-hidden"
+              >
+                <span
+                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full hover:bg-black hover:text-white"
+                >
+                  <i class="fa-regular fa-heart text-lg"></i>
+                </span>
+              </button>
+              <button
+                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-100 rounded-full overflow-hidden"
+              >
+                <span
+                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full hover:bg-black hover:text-white"
+                >
+                  <i class="fa-regular fa-eye text-lg"></i>
+                </span>
+              </button>
+              <button
+                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-200 rounded-full overflow-hidden"
+              >
+                <span
+                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full hover:bg-black hover:text-white"
+                >
+                  <i class="fa-regular fa-chart-bar text-lg"></i>
+                </span>
+              </button>
+              <button
+                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-300 rounded-full overflow-hidden"
+              >
+                <span
+                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full hover:bg-black hover:text-white"
+                >
+                  <i class="fa-solid fa-cart-shopping text-lg"></i>
+                </span>
+              </button>
+            </div>
+            <span
+              class="absolute z-20 top-2 left-2 bg-red-400 text-white text-sm font-bold px-3 py-1 rounded-full"
+              >20% off</span
+            >
+            <img
+              src="./assets/imge/three-big-table.jpg"
+              alt=""
+              class="w-full h-full object-cover object-center"
+            />
+            <img
+              src="./assets/imge/three-big-table-blue.jpg"
+              alt=""
+              class="absolute inset-0 w-full h-full object-cover object-center opacity-0 group-hover:opacity-100 transition-all duration-700 transform group-hover:scale-105"
+            />
+          </div>
+
+          <div class="px-2">
+            <h2
+              class="font-semibold text-xl py-3 hover:text-red-400 duration-200 cursor-pointer"
+            >
+              Three Big Coffee Table
+            </h2>
+            <span class="text-red-400 font-bold text-xl">$150.00</span>
+            <span class="font-semibold text-gray-500 line-through"
+              >$170.00</span
+            >
+            <div class="color-span py-3 flex gap-3">
+              <span
+                class="bg-[#784e39] hover:scale-110 cursor-pointer rounded-full w-7 h-7 inline-block"
+              ></span>
+              <span
+                class="bg-[#add8e6] hover:scale-110 cursor-pointer rounded-full w-7 h-7 inline-block"
+              ></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="px-10 py-10">
+      <div class="grid md:grid-cols-2 grid-cols-1 gap-8">
+        <div
+          class="row-span-2 bg-gray-100 cursor-pointer rounded-2xl flex flex-col items-center relative justify-center overflow-hidden"
+        >
+          <img
+            src="./assets//imge/furniture-1.jpg"
+            alt="Chair"
+            class="h-full w-full object-cover duration-[2000ms] ease-in-out hover:scale-105"
+          />
+          <span
+            class="mb-8 bg-white px-20 absolute bottom-0 py-4 rounded-full cursor-pointer font-medium shadow"
+            >Chairs</span
+          >
+        </div>
+
+        <div
+          class="bg-gray-100 col-span-1 cursor-pointer rounded-2xl flex flex-col items-center relative justify-center overflow-hidden"
+        >
+          <img
+            src="./assets//imge/furniture-2.jpg"
+            alt="Table"
+            class="h-full w-full object-cover duration-[2000ms] ease-in-out hover:scale-105"
+          />
+          <span
+            class="mb-5 bg-white absolute bottom-0 px-8 py-2 rounded-full cursor-pointer font-medium shadow"
+            >Tables</span
+          >
+        </div>
+        <div
+          class="bg-gray-100 col-span-1 cursor-pointer rounded-2xl relative flex flex-col items-center justify-center overflow-hidden"
+        >
+          <img
+            src="./assets/imge/furniture-3.jpg"
+            alt="Decorations"
+            class="h-full w-full object-cover duration-[2000ms] ease-in-out hover:scale-110"
+          />
+          <span
+            class="mb-5 bg-white px-8 py-2 absolute bottom-0 rounded-full cursor-pointer font-medium shadow"
+            >Decorations</span
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="Curated">
+      <div
+        class="content-Curated flex flex-col pt-10 gap-3 px-16 md:px-0 items-center"
+      >
+        <h2 class="text-4xl font-semibold">Curated Just for You</h2>
+        <p class="text-gray-600">
+          Discover a selection of timeless designs and trends that match your
+          style, all in one place.
+        </p>
+      </div>
+
+      <div
+        class="curated-circle grid lg:grid-cols-6 md:grid-cols-4 grid-cols-2 gap-6 p-6 lg:p-20"
+      >
+        <div class="circle flex flex-col items-center">
+          <img
+            src="./assets/imge/circle-newin.jpg"
+            alt=""
+            class="rounded-full w-32 md:w-40 duration-[1500ms] ease-in-out hover:scale-105 cursor-pointer"
+          />
+          <h2 class="pt-3 font-semibold text-lg md:text-2xl text-center">
+            New In
+          </h2>
+        </div>
+
+        <div class="circle flex flex-col items-center">
+          <img
+            src="./assets/imge/circle-lighting.jpg"
+            alt=""
+            class="rounded-full w-32 md:w-40 duration-[1500ms] ease-in-out hover:scale-105 cursor-pointer"
+          />
+          <h2 class="pt-3 font-semibold text-lg md:text-2xl text-center">
+            Lighting
+          </h2>
+        </div>
+
+        <div class="circle hidden md:flex flex-col items-center">
+          <img
+            src="./assets/imge/circle-table.jpg"
+            alt=""
+            class="rounded-full w-40 duration-[1500ms] ease-in-out hover:scale-105 cursor-pointer"
+          />
+          <h2 class="pt-3 font-semibold text-2xl text-center">Table</h2>
+        </div>
+
+        <div class="circle hidden md:flex flex-col items-center">
+          <img
+            src="./assets/imge/circle-chair.jpg"
+            alt=""
+            class="rounded-full w-40 duration-[1500ms] ease-in-out hover:scale-105 cursor-pointer"
+          />
+          <h2 class="pt-3 font-semibold text-2xl text-center">Chair</h2>
+        </div>
+
+        <div class="circle hidden lg:flex flex-col items-center">
+          <img
+            src="./assets/imge/circle-decor.jpg"
+            alt=""
+            class="rounded-full w-40 duration-[1500ms] ease-in-out hover:scale-105 cursor-pointer"
+          />
+          <h2 class="pt-3 font-semibold text-2xl text-center">Decor</h2>
+        </div>
+
+        <div class="circle hidden lg:flex flex-col items-center">
+          <img
+            src="./assets/imge/circle-outdoor.jpg"
+            alt=""
+            class="rounded-full w-40 duration-[1500ms] ease-in-out hover:scale-105 cursor-pointer"
+          />
+          <h2 class="pt-3 font-semibold text-2xl text-center">Outdoor</h2>
+        </div>
+      </div>
+    </section>
+
+    <section class="midel">
+      <div class="contener-all-midel lg:px-14 md:px-8 py-10 gap-4 grid md:grid-cols-2 grid-cols-1">
+        <div class="contenr-one px-10 md:px-0">
+          <div class="img-midel bg-gray-100 rounded-2xl overflow-hidden">
+            <img
+              src="./assets/imge/banner-cls1.jpg"
+              alt=""
+              class="duration-[1500ms] object-cover ease-in-out hover:scale-105 cursor-pointer"
+            />
+          </div>
+          <div class="content flex flex-col items-center">
+            <h2
+              class="text-2xl hover:text-red-400 duration-300 cursor-pointer ease-in-out font-semibold pt-5"
+            >
+              Unbeatable Savings
+            </h2>
+            <p class="text-gray-600 pt-2">
+              Get stylish furniture at discounted prices
+            </p>
+            <span
+              class="bg-black px-8 mt-4 py-4 text-white rounded-full cursor-pointer font-medium"
+              >Shop Now</span
+            >
+          </div>
+        </div>
+
+        <div class="contenr-two  hidden md:block">
+          <div class="img-midel bg-gray-100 rounded-2xl overflow-hidden">
+            <img
+              src="./assets/imge/banner-cls2.jpg"
+              alt=""
+              class="duration-[1500ms] object-cover ease-in-out hover:scale-105 cursor-pointer"
+            />
+          </div>
+          <div class="content flex flex-col items-center">
+            <h2
+              class="text-2xl hover:text-red-400 duration-300 cursor-pointer ease-in-out font-semibold pt-5"
+            >
+              Limited-Time Offers
+            </h2>
+            <p class="text-gray-600 pt-2">
+              Upgrade your home with exclusive deals
+            </p>
+            <span
+              class="bg-black px-8 mt-4 py-4 text-white rounded-full cursor-pointer font-medium"
+              >Shop Now</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="Inspired by You">
+      <div class="content-Inspired flex flex-col gap-3 items-center py-14">
+        <h2 class="text-4xl font-semibold mt-10">Inspired by You</h2>
+        <p class="text-gray-600">
+          Find everything you need to recreate the look.
+        </p>
+      </div>
+      <div class="imge rounded-3xl md:px-28 px-0 overflow-hidden">
+        <img src="./assets/imge/furniture.jpg" alt="" class="rounded-2xl" />
+      </div>
+    </section>
+    <section
+      class="grid grid-cols-1 md:grid-cols-5 py-20 md:py-52 px-6 md:px-20 lg:px-32"
+    >
+      <!-- الصورة تظهر فقط على الشاشات المتوسطة فما فوق -->
+      <div class="banar-imge hidden md:block md:col-span-2">
+        <img
+          src="./assets/imge/tes-furniture1.jpg"
+          alt=""
+          class="rounded-t-2xl md:rounded-l-2xl md:rounded-tr-none h-full w-full object-cover"
+        />
+      </div>
+
+      <!-- اللون ياخد العرض كله في الموبايل -->
+      <div
+        class="banar-color col-span-3 bg-[#ba9272] rounded-2xl md:rounded-r-2xl md:rounded-l-none flex items-center"
+      >
+        <div
+          class="content-banar px-6 md:px-14 gap-6 py-10 md:py-10 flex flex-col text-center md:text-left"
+        >
+          <p class="text-sm text-white uppercase tracking-wide">
+            Elegance and Comfort Combined
+          </p>
+
+          <p class="text-white text-lg md:text-2xl leading-relaxed">
+            "I recently purchased a sofa from this store, and it has completely
+            transformed my living room. The quality is outstanding, and the
+            design fits perfectly with my style. Highly recommend!"
+          </p>
+
+          <div class="text-white space-y-1">
+            <p class="font-semibold text-base">Sarah T.</p>
+            <p class="text-sm">
+              Purchase item: <span class="font-semibold">Linen Wrap Top</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-white border-t">
+      <!-- الجزء العلوي: اللوجو + السوشيال -->
+      <div
+        class="max-w-7xl mx-auto px-6 py-8 flex flex-col md:flex-row items-center justify-between border-b"
+      >
+        <img src="./assets/imge/logo.svg" alt="" class="w-48" />
+
+        <div class="flex items-center gap-4 mt-4 md:mt-0">
+          <a
+            href="#"
+            class="w-10 h-10 flex p-7 items-center justify-center rounded-full border hover:bg-[#1877F2] hover:text-white transition"
+          >
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a
+            href="#"
+            class="w-10 h-10 flex p-7 items-center justify-center rounded-full border hover:bg-[#E4405F] hover:text-white transition"
+          >
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a
+            href="#"
+            class="w-10 h-10 flex p-7 items-center justify-center rounded-full border hover:bg-[#0A66C2] hover:text-white transition"
+          >
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a
+            href="#"
+            class="w-10 h-10 flex p-7 items-center justify-center rounded-full border hover:bg-black hover:text-white transition"
+          >
+            <i class="fas fa-times"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- الأعمدة (ديسكتوب) -->
+      <div class="px-6 py-12 gap-8 hidden md:grid md:grid-cols-5">
+        <!-- Business Contact -->
+        <div>
+          <h3 class="font-bold text-lg mb-4">Business Contact</h3>
+          <ul class="space-y-4 text-sm">
+            <li class="flex items-start gap-3">
+              <span
+                class="w-8 h-8 flex items-center justify-center rounded-full border"
+              >
+                <i class="fas fa-map-marker-alt"></i>
+              </span>
+              <p>123 Yarran st, Punchbowl, NSW 2196, Australia</p>
+            </li>
+            <li class="flex items-center gap-3">
+              <span
+                class="w-8 h-8 flex items-center justify-center rounded-full border"
+              >
+                <i class="fas fa-phone"></i>
+              </span>
+              <p>(64) 8342 1245</p>
+            </li>
+            <li class="flex items-center gap-3">
+              <span
+                class="w-8 h-8 flex items-center justify-center rounded-full border"
+              >
+                <i class="fas fa-envelope"></i>
+              </span>
+              <p>support@example.com</p>
+            </li>
+          </ul>
+          <a href="#" class="text-sm underline block mt-3">Get direction →</a>
+        </div>
+
+        <!-- Subscribe Newsletter -->
+        <div class="col-span-2">
+          <h3 class="font-bold text-lg mb-4">Subscribe Newsletter</h3>
+          <p class="mb-4 text-sm text-gray-600">
+            We invite you to register to read the latest news, offers and events
+            about our company. We promise not spam your inbox.
+          </p>
+          <div class="flex items-center border rounded-full overflow-hidden">
+            <input
+              type="email"
+              placeholder="Enter your e-mail..."
+              class="flex-1 px-4 py-2 outline-none text-sm"
+            />
+            <button class="bg-black text-white rounded-full px-3 py-2">
+              →
+            </button>
+          </div>
+        </div>
+
+        <!-- About Us -->
+        <div class="ml-20">
+          <h3 class="font-bold text-lg mb-4">About Us</h3>
+          <ul class="space-y-2 text-sm text-gray-700">
+            <li><a href="#" class="hover:text-red-400">About Us</a></li>
+            <li><a href="#" class="hover:text-red-400">Contact Us</a></li>
+            <li><a href="#" class="hover:text-red-400">Our Store</a></li>
+            <li><a href="#" class="hover:text-red-400">Our Story</a></li>
+          </ul>
+        </div>
+
+        <!-- Resource -->
+        <div>
+          <h3 class="font-bold text-lg mb-4">Resource</h3>
+          <ul class="space-y-2 text-sm text-gray-700">
+            <li><a href="#" class="hover:text-red-400">Privacy Policies</a></li>
+            <li>
+              <a href="#" class="hover:text-red-400">Terms & Conditions</a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-red-400">Returns & Refunds</a>
+            </li>
+            <li><a href="#" class="hover:text-red-400">FAQ’s</a></li>
+            <li><a href="#" class="hover:text-red-400">Shipping</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- الموبايل: أكوردين -->
+      <div class="px-6 py-8 md:hidden space-y-4">
+        <!-- Business Contact -->
+        <details class="border-b pb-3">
+          <summary
+            class="flex justify-between items-center cursor-pointer font-bold text-lg"
+          >
+            Business Contact <span class="text-xl">+</span>
+          </summary>
+          <ul class="space-y-4 mt-3 text-sm">
+            <li class="flex items-start gap-3">
+              <span
+                class="w-8 h-8 flex items-center justify-center rounded-full border"
+              >
+                <i class="fas fa-map-marker-alt"></i>
+              </span>
+              <p>123 Yarran st, Punchbowl, NSW 2196, Australia</p>
+            </li>
+            <li class="flex items-center gap-3">
+              <span
+                class="w-8 h-8 flex items-center justify-center rounded-full border"
+              >
+                <i class="fas fa-phone"></i>
+              </span>
+              <p>(64) 8342 1245</p>
+            </li>
+            <li class="flex items-center gap-3">
+              <span
+                class="w-8 h-8 flex items-center justify-center rounded-full border"
+              >
+                <i class="fas fa-envelope"></i>
+              </span>
+              <p>support@example.com</p>
+            </li>
+          </ul>
+        </details>
+
+        <!-- Subscribe Newsletter -->
+        <details class="border-b pb-3">
+          <summary
+            class="flex justify-between items-center cursor-pointer font-bold text-lg"
+          >
+            Subscribe Newsletter <span class="text-xl">+</span>
+          </summary>
+          <p class="mt-3 text-sm text-gray-600">
+            We invite you to register to read the latest news, offers and events
+            about our company.
+          </p>
+          <div
+            class="flex items-center border rounded-full overflow-hidden mt-3"
+          >
+            <input
+              type="email"
+              placeholder="Enter your e-mail..."
+              class="flex-1 px-4 py-2 outline-none text-sm"
+            />
+            <button class="bg-black text-white rounded-full px-3 py-2">
+              →
+            </button>
+          </div>
+        </details>
+
+        <!-- About Us -->
+        <details class="border-b pb-3">
+          <summary
+            class="flex justify-between items-center cursor-pointer font-bold text-lg"
+          >
+            About Us <span class="text-xl">+</span>
+          </summary>
+          <ul class="space-y-2 mt-3 text-sm text-gray-700">
+            <li><a href="#" class="hover:text-red-400">About Us</a></li>
+            <li><a href="#" class="hover:text-red-400">Contact Us</a></li>
+            <li><a href="#" class="hover:text-red-400">Our Store</a></li>
+            <li><a href="#" class="hover:text-red-400">Our Story</a></li>
+          </ul>
+        </details>
+
+        <!-- Resource -->
+        <details class="border-b pb-3">
+          <summary
+            class="flex justify-between items-center cursor-pointer font-bold text-lg"
+          >
+            Resource <span class="text-xl">+</span>
+          </summary>
+          <ul class="space-y-2 mt-3 text-sm text-gray-700">
+            <li><a href="#" class="hover:text-red-400">Privacy Policies</a></li>
+            <li>
+              <a href="#" class="hover:text-red-400">Terms & Conditions</a>
+            </li>
+            <li>
+              <a href="#" class="hover:text-red-400">Returns & Refunds</a>
+            </li>
+            <li><a href="#" class="hover:text-red-400">FAQ’s</a></li>
+            <li><a href="#" class="hover:text-red-400">Shipping</a></li>
+          </ul>
+        </details>
+      </div>
+    </footer>
+  </body>
+</html>
