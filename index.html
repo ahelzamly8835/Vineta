@@ -62,13 +62,18 @@
     </div>
 
     <div
-      class="hed border-b pb-5 px-5 flex items-center justify-between mt-5 lg:m-5"
-    >
-      <!-- زرار المينيو (للموبايل) -->
-      <div class="block lg:hidden">
-        <i class="fa-solid fa-bars text-2xl cursor-pointer"></i>
-      </div>
-
+      class="hed border-b pb-5 px-5 flex items-center justify-between mt-5 lg:m-5">
+    <button id="menu-btn" class="block md:hidden relative ml-10">
+      <i class="fa-solid fa-bars text-2xl cursor-pointer"></i>
+    </button>
+    <!-- Menu -->
+    <div id="menu" class="hidden bg-gray-400/40 absolute mt-5 top-20 left-5 w-32 rounded-xl md:hidden">
+      <ul class="flex flex-col justify-center items-center p-2 text-white gap-2">
+        <li class="cursor-pointer duration-200 ease-in-out hover:text-red-400">Home</li>
+        <li class="cursor-pointer duration-200 ease-in-out hover:text-red-400"><a href="./Cart Page.html">Shop</a></li>
+        <li class="cursor-pointer duration-200 ease-in-out hover:text-red-400"><a href="./proudct.html">Products</a></li>
+      </ul>
+    </div>
       <!-- اللوجو -->
       <a href="#" class="cursor-pointer">
         <img src="./assets/imge/logo.svg" alt="Vineta" class="h-10" />
@@ -105,16 +110,16 @@
         </div>
 
         <div
-          class="hidden lg:flex items-center gap-2 cursor-pointer text-xl hover:text-red-400 duration-200"
+          class="flex items-center gap-2 cursor-pointer text-xl hover:text-red-400 duration-200"
         >
-          <i class="fa-regular fa-heart"></i>
-          <span class="text-sm"><a href="./wishlist.html">Wishlist</a></span>
+        <a href="./wishlist.html"><i class="fa-regular fa-heart"></i></a>
+          <span class="text-sm hidden md:inline"><a href="./wishlist.html">Wishlist</a></span>
         </div>
         <div
-          class="flex items-center cursor-pointer hover:text-red-400 text-xl duration-200 gap-2"
+          class="hidden lg:flex items-center cursor-pointer hover:text-red-400 text-xl duration-200 gap-2"
         >
           <i class="fa-brands fa-shopify"></i>
-          <span class="hidden lg:inline text-sm">cart</span>
+          <span class="hidden md:inline text-sm">cart</span>
         </div>
         <!-- أيكونات بتختفي في الموبايل -->
       </div>
@@ -122,7 +127,7 @@
 
     <nav>
       <ul
-        class="hidden lg:flex justify-center items-center gap-5 font-semibold"
+        class="hidden flex-col md:flex md:flex-row justify-center items-center gap-5 font-semibold "
       >
         <li class="cursor-pointer duration-200 ease-in-out hover:text-red-400">
           Home
@@ -976,4 +981,5 @@
       </div>
     </footer>
   </body>
+  <script src="./main.js"></script>
 </html>

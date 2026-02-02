@@ -40,10 +40,19 @@
     <div
       class="hed border-b pb-5 px-5 flex items-center justify-between mt-5"
     >
-      <!-- زرار المينيو (للموبايل) -->
-      <div class="block lg:hidden">
-        <i class="fa-solid fa-bars text-2xl cursor-pointer"></i>
-      </div>
+
+    <button id="menu-btn" class="block md:hidden relative ml-8">
+      <i class="fa-solid fa-bars text-2xl cursor-pointer"></i>
+    </button>
+    <!-- Menu -->
+    <div id="menu" class="hidden bg-gray-400/40 absolute mt-10 top-20 left-5 w-32  rounded-xl md:hidden">
+      <ul class="flex flex-col justify-center items-center p-2 text-white gap-2">
+        <li class="cursor-pointer duration-200 ease-in-out hover:text-red-400"><a href="./index.html">Home</a></li>
+        <li class="cursor-pointer duration-200 ease-in-out hover:text-red-400"><a href="./Cart Page.html">Shop</a></li>
+        <li class="cursor-pointer duration-200 ease-in-out hover:text-red-400"><a href="./proudct.html">Products</a></li>
+      </ul>
+    </div>
+
      <a href="#" class="cursor-poin">
       <img src="./assets/imge/logo.svg" alt="Vineta" class="h-10 ml-10">
     </a>
@@ -61,8 +70,8 @@
     <div class="icons gap-7 flex items-center text-xl ">
         <i class=" fa-solid fa-magnifying-glass cursor-pointer duration-200 ease-in-out hover:text-red-400"></i>
         <i class="fa-regular fa-user text-l hidden lg:flex cursor-pointer duration-200 ease-in-out hover:text-red-400"></i>
-        <i class="fa-regular fa-heart cursor-pointer hidden lg:flex duration-200 ease-in-out hover:text-red-400"><a href="./wishlist.html"></a></i>
-        <i class="fa-brands fa-shopify cursor-pointer duration-200 ease-in-out hover:text-red-400"></i>
+        <a href="./wishlist.html"><i class="fa-regular fa-heart cursor-pointer flex duration-200 ease-in-out hover:text-red-400"></i></a>
+        <i class="fa-brands fa-shopify hidden md:flex cursor-pointer duration-200 ease-in-out hover:text-red-400"></i>
     </div>
 </div>
 </section>
@@ -707,5 +716,6 @@
       </details>
     </div>
   </footer>
+  <script src="./main.js"></script>
 </body>
 </html>

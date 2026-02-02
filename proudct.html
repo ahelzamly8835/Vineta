@@ -58,10 +58,19 @@
       </div>
     </div>
     <div class="hed lg:px-14 px-0 flex items-center justify-between m-5">
-      <!-- زرار المينيو (للموبايل) -->
-      <div class="block md:hidden">
+
+      <button id="menu-btn" class="block md:hidden relative ml-12">
         <i class="fa-solid fa-bars text-2xl cursor-pointer"></i>
+      </button>
+      <!-- Menu -->
+      <div id="menu" class="hidden bg-gray-400/40 absolute mt-8 top-20 left-5 w-32  rounded-xl md:hidden">
+        <ul class="flex flex-col justify-center items-center p-2 text-white gap-2">
+          <li class="cursor-pointer duration-200 ease-in-out hover:text-red-400"><a href="./index.html">Home</a></li>
+          <li class="cursor-pointer duration-200 ease-in-out hover:text-red-400"><a href="./Cart Page.html">Shop</a></li>
+          <li class="cursor-pointer duration-200 ease-in-out hover:text-red-400"><a href="./proudct.html">Products</a></li>
+        </ul>
       </div>
+  
       <a href="#" class="cursor-pointer ml-10 md:ml-0">
         <img src="./assets/imge/logo.svg" alt="Vineta" />
       </a>
@@ -103,21 +112,21 @@
       </nav>
       <div class="icons gap-5 flex items-center text-xl">
         <i
-          class="fa-solid fa-magnifying-glass cursor-pointer duration-200 ease-in-out hover:text-red-400"
+          class="fa-solid fa-magnifying-glass flex cursor-pointer duration-200 ease-in-out hover:text-red-400"
         ></i>
         <i
-          class="fa-regular fa-user lg:flex hidden text-l cursor-pointer duration-200 ease-in-out hover:text-red-400"
+          class="fa-regular fa-user md:flex hidden text-l cursor-pointer duration-200 ease-in-out hover:text-red-400"
         ></i>
 
         <div class="wishlist">
           <a href="./wishlist.html">
-          <i class="fa-regular fa-heart lg:flex hidden cursor-pointer duration-200 ease-in-out hover:text-red-400">
+          <i class="fa-regular fa-heart flex cursor-pointer duration-200 ease-in-out hover:text-red-400">
           </i>
           </a>
         </div>
 
         <i
-          class="fa-brands fa-shopify cursor-pointer duration-200 ease-in-out hover:text-red-400"
+          class="fa-brands fa-shopify hidden md:flex cursor-pointer duration-200 ease-in-out hover:text-red-400"
         ></i>
       </div>
     </div>
@@ -143,1032 +152,101 @@
       </div>
     </section>
     <section class="Picks">
+      
       <div
-        class="items-boxs grid md:grid-cols-3 lg:grid-cols-4 grid-cols-2 mt-10 gap-5 px-5"
+        class="items-boxs grid md:grid-cols-3 lg:grid-cols-4 grid-cols-2 mt-10 gap-5 px-5">
+ <!-- كرت -->
+ <div class="card group relative">
+  <!-- الصورة + الأيقونات -->
+
+  <div
+    class="boxs-picks w-full overflow-hidden relative cursor-pointer rounded-xl"
+  >
+    <!-- الأيقونات -->
+    <div
+      class="absolute top-2 right-2 flex flex-col items-center gap-2 z-20"
+    >
+      <button
+        class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-0 rounded-full overflow-hidden"
       >
-        <!-- كرت -->
-        <div class="card group">
-          <!-- الصورة + الأيقونات -->
-          <div
-            class="boxs-picks w-full overflow-hidden relative cursor-pointer rounded-xl"
-          >
-            <!-- الأيقونات -->
-            <div
-              class="absolute top-2 right-2 flex flex-col items-center gap-2 z-20"
-            >
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-0 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-heart text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-100 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-eye text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-200 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-chart-bar text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-300 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-solid fa-cart-shopping text-lg"></i>
-                </span>
-              </button>
-            </div>
+        <span
+          class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
+        >
+          <i class="fa-regular fa-heart text-lg"></i>
+        </span>
+      </button>
+      <button
+        class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-100 rounded-full overflow-hidden"
+      >
+        <span
+          class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
+        >
+          <i class="fa-regular fa-eye text-lg"></i>
+        </span>
+      </button>
+      <button
+        class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-200 rounded-full overflow-hidden"
+      >
+        <span
+          class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
+        >
+          <i class="fa-regular fa-chart-bar text-lg"></i>
+        </span>
+      </button>
+      <button
+        class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-300 rounded-full overflow-hidden"
+      >
+        <span
+          class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
+        >
+          <i class="fa-solid fa-cart-shopping text-lg"></i>
+        </span>
+      </button>
+    </div>
 
-            <!-- الخصم -->
-            <span
-              class="absolute z-20 top-2 left-2 bg-red-400 text-white text-sm font-bold px-3 py-1 rounded-full"
-              >20% off</span
-            >
+    <span
+      class="bg-black rounded-full w-20 h-20 md:h-28 md:w-28 flex items-center justify-center text-white absolute z-10 md:top-40 top-20 left-14 md:left-20"
+      >Sold Out</span
+    >
+    <!-- الصورة -->
 
-            <!-- الصورة -->
-            <img
-              src="./assets/imge/women-black-1.jpg"
-              alt=""
-              class="w-full h-full object-cover object-center duration-500 ease-in-out hover:scale-105"
-            />
-          </div>
+    <img
+      src="./assets/imge/women-black-1.jpg"
+      alt=""
+      class="w-full h-full object-cover object-center"
+    />
+  </div>
 
-          <!-- التفاصيل تحت الصورة -->
-          <div class="contnt mt-3 pb-10">
-            <h2
-              class="font-semibold text-lg hover:text-red-400 duration-200 cursor-pointer"
-            >
-              Graphic Printed Drop Shoulder Sleeves
-            </h2>
-            <div class="flex items-center gap-2">
-              <span class="text-red-400 font-bold text-lg">$120.00</span>
-              <span class="font-semibold text-gray-500 line-through"
-                >$150.00</span
-              >
-            </div>
+  <div
+    class="lir absolute bg-white cursor-pointer inset-0 opacity-30"
+  ></div>
 
-            <!-- الألوان -->
-            <div class="color-span py-3 flex gap-3">
-              <span
-                class="bg-[#b58e68] duration-300 hover:scale-110 ease-in-out cursor-pointer rounded-full w-5 h-5 inline-block"
-              ></span>
-              <span
-                class="bg-black rounded-full duration-300 hover:scale-110 ease-in-out cursor-pointer w-5 h-5 inline-block"
-              ></span>
-              <span
-                class="bg-[#784e39] duration-300 hover:scale-110 ease-in-out rounded-full cursor-pointer w-5 h-5 inline-block"
-              ></span>
-            </div>
-          </div>
-        </div>
-        <!-- نهاية الكرت -->
+  <!-- التفاصيل تحت الصورة -->
+  <div class="contnt mt-3 pb-10">
+    <h2
+      class="font-semibold text-lg hover:text-red-400 duration-200 cursor-pointer"
+    >
+      Loose Fit Tee
+    </h2>
+    <div class="flex items-center gap-2">
+      <span class="text-red-400 font-bold text-lg">$48.00</span>
+    </div>
 
-        <!-- كرت -->
-        <div class="card group relative">
-          <!-- الصورة + الأيقونات -->
-
-          <div
-            class="boxs-picks w-full overflow-hidden relative cursor-pointer rounded-xl"
-          >
-            <!-- الأيقونات -->
-            <div
-              class="absolute top-2 right-2 flex flex-col items-center gap-2 z-20"
-            >
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-0 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-heart text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-100 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-eye text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-200 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-chart-bar text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-300 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-solid fa-cart-shopping text-lg"></i>
-                </span>
-              </button>
-            </div>
-
-            <span
-              class="bg-black rounded-full w-20 h-20 md:w-28 md:h-28 flex items-center justify-center text-white absolute z-10 lg:top-40 top-24 right-14 lg:right-28"
-              >Sold Out</span
-            >
-            <!-- الصورة -->
-
-            <img
-              src="./assets/imge/women-black-1.jpg"
-              alt=""
-              class="w-full h-full object-cover object-center"
-            />
-          </div>
-
-          <div
-            class="lir absolute bg-white cursor-pointer inset-0 opacity-30"
-          ></div>
-
-          <!-- التفاصيل تحت الصورة -->
-          <div class="contnt mt-3 pb-10">
-            <h2
-              class="font-semibold text-lg hover:text-red-400 duration-200 cursor-pointer"
-            >
-              Loose Fit Tee
-            </h2>
-            <div class="flex items-center gap-2">
-              <span class="text-red-400 font-bold text-lg">$48.00</span>
-            </div>
-
-            <!-- الألوان -->
-            <div class="color-span py-3 flex gap-3">
-              <span
-                class="bg-[#b58e68] duration-300 hover:scale-110 ease-in-out cursor-pointer rounded-full w-5 h-5 inline-block"
-              ></span>
-              <span
-                class="bg-black rounded-full duration-300 hover:scale-110 ease-in-out cursor-pointer w-5 h-5 inline-block"
-              ></span>
-              <span
-                class="bg-[#784e39] duration-300 hover:scale-110 ease-in-out rounded-full cursor-pointer w-5 h-5 inline-block"
-              ></span>
-            </div>
-          </div>
-        </div>
-        <!-- نهاية الكرت -->
-
-        <!-- كرت -->
-        <div class="card group">
-          <!-- الصورة + الأيقونات -->
-          <div
-            class="boxs-picks w-full overflow-hidden relative cursor-pointer rounded-xl"
-          >
-            <!-- الأيقونات -->
-            <div
-              class="absolute top-2 right-2 flex flex-col items-center gap-2 z-20"
-            >
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-0 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-heart text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-100 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-eye text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-200 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-chart-bar text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-300 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-solid fa-cart-shopping text-lg"></i>
-                </span>
-              </button>
-            </div>
-
-            <!-- الخصم -->
-            <span
-              class="absolute z-20 top-2 left-2 bg-red-400 text-white text-sm font-bold px-3 py-1 rounded-full"
-              >20% off</span
-            >
-
-            <!-- الصورة -->
-            <img
-              src="./assets/imge/women-black-1.jpg"
-              alt=""
-              class="w-full h-full object-cover object-center duration-500 ease-in-out hover:scale-105"
-            />
-          </div>
-
-          <!-- التفاصيل تحت الصورة -->
-          <div class="contnt mt-3 pb-10">
-            <h2
-              class="font-semibold text-lg hover:text-red-400 duration-200 cursor-pointer"
-            >
-              Long Regular Fit Tee
-            </h2>
-            <div class="flex items-center gap-2">
-              <span class="text-red-400 font-bold text-lg">$60.00</span>
-              <span class="font-semibold text-gray-500 line-through"
-                >$70.00</span
-              >
-            </div>
-
-            <!-- الألوان -->
-            <div class="color-span py-3 flex gap-3">
-              <span
-                class="bg-[#b58e68] duration-300 hover:scale-110 ease-in-out cursor-pointer rounded-full w-5 h-5 inline-block"
-              ></span>
-              <span
-                class="bg-black rounded-full duration-300 hover:scale-110 ease-in-out cursor-pointer w-5 h-5 inline-block"
-              ></span>
-              <span
-                class="bg-[#784e39] duration-300 hover:scale-110 ease-in-out rounded-full cursor-pointer w-5 h-5 inline-block"
-              ></span>
-            </div>
-          </div>
-        </div>
-        <!-- نهاية الكرت -->
-
-        <!-- كرت -->
-        <div class="card group">
-          <!-- الصورة + الأيقونات -->
-          <div
-            class="boxs-picks w-full overflow-hidden relative cursor-pointer rounded-xl"
-          >
-            <!-- الأيقونات -->
-            <div
-              class="absolute top-2 right-2 flex flex-col items-center gap-2 z-20"
-            >
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-0 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-heart text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-100 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-eye text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-200 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-chart-bar text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-300 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-solid fa-cart-shopping text-lg"></i>
-                </span>
-              </button>
-            </div>
-
-            <!-- الصورة -->
-            <img
-              src="./assets/imge/women-black-1.jpg"
-              alt=""
-              class="w-full h-full object-cover object-center duration-500 ease-in-out hover:scale-105"
-            />
-          </div>
-
-          <!-- التفاصيل تحت الصورة -->
-          <div class="contnt mt-3 pb-10">
-            <h2
-              class="font-semibold text-lg hover:text-red-400 duration-200 cursor-pointer"
-            >
-              Oversize Fit Tee
-            </h2>
-            <div class="flex items-center gap-2">
-              <span class="text-red-400 font-bold text-lg">$65.00</span>
-            </div>
-
-            <!-- الألوان -->
-            <div class="color-span py-3 flex gap-3">
-              <span
-                class="bg-[#b58e68] duration-300 hover:scale-110 ease-in-out cursor-pointer rounded-full w-5 h-5 inline-block"
-              ></span>
-              <span
-                class="bg-black rounded-full duration-300 hover:scale-110 ease-in-out cursor-pointer w-5 h-5 inline-block"
-              ></span>
-              <span
-                class="bg-[#784e39] duration-300 hover:scale-110 ease-in-out rounded-full cursor-pointer w-5 h-5 inline-block"
-              ></span>
-            </div>
-          </div>
-        </div>
-        <!-- نهاية الكرت -->
-
-        <!-- كرت -->
-        <div class="card group">
-          <!-- الصورة + الأيقونات -->
-          <div
-            class="boxs-picks w-full overflow-hidden relative cursor-pointer rounded-xl"
-          >
-            <!-- الأيقونات -->
-            <div
-              class="absolute top-2 right-2 flex flex-col items-center gap-2 z-20"
-            >
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-0 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-heart text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-100 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-eye text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-200 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-chart-bar text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-300 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-solid fa-cart-shopping text-lg"></i>
-                </span>
-              </button>
-            </div>
-
-            <!-- الصورة -->
-            <img
-              src="./assets/imge/women-black-1.jpg"
-              alt=""
-              class="w-full h-full object-cover object-center duration-500 ease-in-out hover:scale-105"
-            />
-          </div>
-
-          <!-- التفاصيل تحت الصورة -->
-          <div class="contnt mt-3 pb-10">
-            <h2
-              class="font-semibold text-lg hover:text-red-400 duration-200 cursor-pointer"
-            >
-              Midi Knit Dress
-            </h2>
-            <div class="flex items-center gap-2">
-              <span class="text-red-400 font-bold text-lg">$60.00</span>
-            </div>
-
-            <!-- الألوان -->
-            <div class="color-span py-3 flex gap-3">
-              <span
-                class="bg-[#b58e68] duration-300 hover:scale-110 ease-in-out cursor-pointer rounded-full w-5 h-5 inline-block"
-              ></span>
-              <span
-                class="bg-black rounded-full duration-300 hover:scale-110 ease-in-out cursor-pointer w-5 h-5 inline-block"
-              ></span>
-              <span
-                class="bg-[#784e39] duration-300 hover:scale-110 ease-in-out rounded-full cursor-pointer w-5 h-5 inline-block"
-              ></span>
-            </div>
-          </div>
-        </div>
-        <!-- نهاية الكرت -->
-
-        <!-- كرت -->
-        <div class="card group">
-          <!-- الصورة + الأيقونات -->
-          <div
-            class="boxs-picks w-full overflow-hidden relative cursor-pointer rounded-xl"
-          >
-            <!-- الأيقونات -->
-            <div
-              class="absolute top-2 right-2 flex flex-col items-center gap-2 z-20"
-            >
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-0 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-heart text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-100 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-eye text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-200 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-chart-bar text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-300 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-solid fa-cart-shopping text-lg"></i>
-                </span>
-              </button>
-            </div>
-
-            <!-- الصورة -->
-            <img
-              src="./assets/imge/women-black-1.jpg"
-              alt=""
-              class="w-full h-full object-cover object-center duration-500 ease-in-out hover:scale-105"
-            />
-          </div>
-
-          <!-- التفاصيل تحت الصورة -->
-          <div class="contnt mt-3 pb-10">
-            <h2
-              class="font-semibold text-lg hover:text-red-400 duration-200 cursor-pointer"
-            >
-              Bow-Tie T-Shirt
-            </h2>
-            <div class="flex items-center gap-2">
-              <span class="text-red-400 font-bold text-lg">$92.00</span>
-            </div>
-
-            <!-- الألوان -->
-            <div class="color-span py-3 flex gap-3">
-              <span
-                class="bg-[#b58e68] duration-300 hover:scale-110 ease-in-out cursor-pointer rounded-full w-5 h-5 inline-block"
-              ></span>
-              <span
-                class="bg-black rounded-full duration-300 hover:scale-110 ease-in-out cursor-pointer w-5 h-5 inline-block"
-              ></span>
-              <span
-                class="bg-[#784e39] duration-300 hover:scale-110 ease-in-out rounded-full cursor-pointer w-5 h-5 inline-block"
-              ></span>
-            </div>
-          </div>
-        </div>
-        <!-- نهاية الكرت -->
-
-        <!-- كرت -->
-        <div class="card group">
-          <!-- الصورة + الأيقونات -->
-          <div
-            class="boxs-picks w-full overflow-hidden relative cursor-pointer rounded-xl"
-          >
-            <!-- الأيقونات -->
-            <div
-              class="absolute top-2 right-2 flex flex-col items-center gap-2 z-20"
-            >
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-0 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-heart text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-100 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-eye text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-200 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-chart-bar text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-300 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-solid fa-cart-shopping text-lg"></i>
-                </span>
-              </button>
-            </div>
-
-            <!-- الصورة -->
-            <img
-              src="./assets/imge/women-black-1.jpg"
-              alt=""
-              class="w-full h-full object-cover object-center duration-500 ease-in-out hover:scale-105"
-            />
-          </div>
-
-          <!-- التفاصيل تحت الصورة -->
-          <div class="contnt mt-3 pb-10">
-            <h2
-              class="font-semibold text-lg hover:text-red-400 duration-200 cursor-pointer"
-            >
-              Crop College T-Shirt
-            </h2>
-            <div class="flex items-center gap-2">
-              <span class="text-red-400 font-bold text-lg">$82.00</span>
-            </div>
-
-            <!-- الألوان -->
-            <div class="color-span py-3 flex gap-3">
-              <span
-                class="bg-[#b58e68] duration-300 hover:scale-110 ease-in-out cursor-pointer rounded-full w-5 h-5 inline-block"
-              ></span>
-              <span
-                class="bg-black rounded-full duration-300 hover:scale-110 ease-in-out cursor-pointer w-5 h-5 inline-block"
-              ></span>
-              <span
-                class="bg-[#784e39] duration-300 hover:scale-110 ease-in-out rounded-full cursor-pointer w-5 h-5 inline-block"
-              ></span>
-            </div>
-          </div>
-        </div>
-        <!-- نهاية الكرت -->
-
-        <!-- كرت -->
-        <div class="card group">
-          <!-- الصورة + الأيقونات -->
-          <div
-            class="boxs-picks w-full overflow-hidden relative cursor-pointer rounded-xl"
-          >
-            <!-- الأيقونات -->
-            <div
-              class="absolute top-2 right-2 flex flex-col items-center gap-2 z-20"
-            >
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-0 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-heart text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-100 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-eye text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-200 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-chart-bar text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-300 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-solid fa-cart-shopping text-lg"></i>
-                </span>
-              </button>
-            </div>
-
-            <!-- الصورة -->
-            <img
-              src="./assets/imge/women-black-1.jpg"
-              alt=""
-              class="w-full h-full object-cover object-center duration-500 ease-in-out hover:scale-105"
-            />
-          </div>
-
-          <!-- التفاصيل تحت الصورة -->
-          <div class="contnt mt-3 pb-10">
-            <h2
-              class="font-semibold text-lg hover:text-red-400 duration-200 cursor-pointer"
-            >
-              Regular Fit Fine Knit Polo Shirt
-            </h2>
-            <div class="flex items-center gap-2">
-              <span class="text-red-400 font-bold text-lg">$130.00</span>
-            </div>
-
-            <!-- الألوان -->
-            <div class="color-span py-3 flex gap-3">
-              <span
-                class="bg-[#b58e68] duration-300 hover:scale-110 ease-in-out cursor-pointer rounded-full w-5 h-5 inline-block"
-              ></span>
-              <span
-                class="bg-black rounded-full duration-300 hover:scale-110 ease-in-out cursor-pointer w-5 h-5 inline-block"
-              ></span>
-              <span
-                class="bg-[#784e39] duration-300 hover:scale-110 ease-in-out rounded-full cursor-pointer w-5 h-5 inline-block"
-              ></span>
-            </div>
-          </div>
-        </div>
-        <!-- نهاية الكرت -->
-
-        <!-- كرت -->
-        <div class="card group">
-          <!-- الصورة + الأيقونات -->
-          <div
-            class="boxs-picks w-full overflow-hidden relative cursor-pointer rounded-xl"
-          >
-            <!-- الأيقونات -->
-            <div
-              class="absolute top-2 right-2 flex flex-col items-center gap-2 z-20"
-            >
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-0 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-heart text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-100 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-eye text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-200 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-chart-bar text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-300 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-solid fa-cart-shopping text-lg"></i>
-                </span>
-              </button>
-            </div>
-
-            <!-- الصورة -->
-            <img
-              src="./assets/imge/women-black-1.jpg"
-              alt=""
-              class="w-full h-full object-cover object-center duration-500 ease-in-out hover:scale-105"
-            />
-          </div>
-
-          <!-- التفاصيل تحت الصورة -->
-          <div class="contnt mt-3 pb-10">
-            <h2
-              class="font-semibold text-lg hover:text-red-400 duration-200 cursor-pointer"
-            >
-              Basic Sport T-Shirt Crew Neck Ribbed
-            </h2>
-            <div class="flex items-center gap-2">
-              <span class="text-red-400 font-bold text-lg">$70.00</span>
-            </div>
-
-            <!-- الألوان -->
-            <div class="color-span py-3 flex gap-3">
-              <span
-                class="bg-[#b58e68] duration-300 hover:scale-110 ease-in-out cursor-pointer rounded-full w-5 h-5 inline-block"
-              ></span>
-              <span
-                class="bg-black rounded-full duration-300 hover:scale-110 ease-in-out cursor-pointer w-5 h-5 inline-block"
-              ></span>
-              <span
-                class="bg-[#784e39] duration-300 hover:scale-110 ease-in-out rounded-full cursor-pointer w-5 h-5 inline-block"
-              ></span>
-            </div>
-          </div>
-        </div>
-        <!-- نهاية الكرت -->
-
-        <!-- كرت -->
-        <div class="card group">
-          <!-- الصورة + الأيقونات -->
-          <div
-            class="boxs-picks w-full overflow-hidden relative cursor-pointer rounded-xl"
-          >
-            <!-- الأيقونات -->
-            <div
-              class="absolute top-2 right-2 flex flex-col items-center gap-2 z-20"
-            >
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-0 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-heart text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-100 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-eye text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-200 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-chart-bar text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-300 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-solid fa-cart-shopping text-lg"></i>
-                </span>
-              </button>
-            </div>
-
-            <!-- الصورة -->
-            <img
-              src="./assets/imge/women-black-1.jpg"
-              alt=""
-              class="w-full h-full object-cover object-center duration-500 ease-in-out hover:scale-105"
-            />
-          </div>
-
-          <!-- التفاصيل تحت الصورة -->
-          <div class="contnt mt-3 pb-10">
-            <h2
-              class="font-semibold text-lg hover:text-red-400 duration-200 cursor-pointer"
-            >
-              Muscle Fit Polo Shirt
-            </h2>
-            <div class="flex items-center gap-2">
-              <span class="text-red-400 font-bold text-lg">$80.00</span>
-            </div>
-
-            <!-- الألوان -->
-            <div class="color-span py-3 flex gap-3">
-              <span
-                class="bg-[#b58e68] duration-300 hover:scale-110 ease-in-out cursor-pointer rounded-full w-5 h-5 inline-block"
-              ></span>
-              <span
-                class="bg-black rounded-full duration-300 hover:scale-110 ease-in-out cursor-pointer w-5 h-5 inline-block"
-              ></span>
-              <span
-                class="bg-[#784e39] duration-300 hover:scale-110 ease-in-out rounded-full cursor-pointer w-5 h-5 inline-block"
-              ></span>
-            </div>
-          </div>
-        </div>
-        <!-- نهاية الكرت -->
-
-        <!-- كرت -->
-        <div class="card group">
-          <!-- الصورة + الأيقونات -->
-          <div
-            class="boxs-picks w-full overflow-hidden relative cursor-pointer rounded-xl"
-          >
-            <!-- الأيقونات -->
-            <div
-              class="absolute top-2 right-2 flex flex-col items-center gap-2 z-20"
-            >
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-0 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-heart text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-100 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-eye text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-200 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-chart-bar text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-300 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-solid fa-cart-shopping text-lg"></i>
-                </span>
-              </button>
-            </div>
-
-            <!-- الصورة -->
-            <img
-              src="./assets/imge/women-black-1.jpg"
-              alt=""
-              class="w-full h-full object-cover object-center duration-500 ease-in-out hover:scale-105"
-            />
-          </div>
-
-          <!-- التفاصيل تحت الصورة -->
-          <div class="contnt mt-3 pb-10">
-            <h2
-              class="font-semibold text-lg hover:text-red-400 duration-200 cursor-pointer"
-            >
-              Long Sleeve T-Shirt
-            </h2>
-            <div class="flex items-center gap-2">
-              <span class="text-red-400 font-bold text-lg">$110.00</span>
-            </div>
-
-            <!-- الألوان -->
-            <div class="color-span py-3 flex gap-3">
-              <span
-                class="bg-[#b58e68] duration-300 hover:scale-110 ease-in-out cursor-pointer rounded-full w-5 h-5 inline-block"
-              ></span>
-              <span
-                class="bg-black rounded-full duration-300 hover:scale-110 ease-in-out cursor-pointer w-5 h-5 inline-block"
-              ></span>
-              <span
-                class="bg-[#784e39] duration-300 hover:scale-110 ease-in-out rounded-full cursor-pointer w-5 h-5 inline-block"
-              ></span>
-            </div>
-          </div>
-        </div>
-        <!-- نهاية الكرت -->
-
-        <!-- كرت -->
-        <div class="card group">
-          <!-- الصورة + الأيقونات -->
-          <div
-            class="boxs-picks w-full overflow-hidden relative cursor-pointer rounded-xl"
-          >
-            <!-- الأيقونات -->
-            <div
-              class="absolute top-2 right-2 flex flex-col items-center gap-2 z-20"
-            >
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-0 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-heart text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-100 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-eye text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-200 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-regular fa-chart-bar text-lg"></i>
-                </span>
-              </button>
-              <button
-                class="w-10 h-10 translate-x-16 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition duration-500 ease-in-out delay-300 rounded-full overflow-hidden"
-              >
-                <span
-                  class="w-10 h-10 flex items-center justify-center bg-white text-black rounded-full transition-colors duration-200 ease-in-out hover:bg-black hover:text-white"
-                >
-                  <i class="fa-solid fa-cart-shopping text-lg"></i>
-                </span>
-              </button>
-            </div>
-
-            <!-- الصورة -->
-            <img
-              src="./assets/imge/women-black-1.jpg"
-              alt=""
-              class="w-full h-full object-cover object-center duration-500 ease-in-out hover:scale-105"
-            />
-          </div>
-
-          <!-- التفاصيل تحت الصورة -->
-          <div class="contnt mt-3 pb-10">
-            <h2
-              class="font-semibold text-lg hover:text-red-400 duration-200 cursor-pointer"
-            >
-              COOLMAX Loose Fit Tee
-            </h2>
-            <div class="flex items-center gap-2">
-              <span class="text-red-400 font-bold text-lg">$50.00</span>
-            </div>
-
-            <!-- الألوان -->
-            <div class="color-span py-3 flex gap-3">
-              <span
-                class="bg-[#b58e68] duration-300 hover:scale-110 ease-in-out cursor-pointer rounded-full w-5 h-5 inline-block"
-              ></span>
-              <span
-                class="bg-black rounded-full duration-300 hover:scale-110 ease-in-out cursor-pointer w-5 h-5 inline-block"
-              ></span>
-              <span
-                class="bg-[#784e39] duration-300 hover:scale-110 ease-in-out rounded-full cursor-pointer w-5 h-5 inline-block"
-              ></span>
-            </div>
-          </div>
-        </div>
-        <!-- نهاية الكرت -->
+    <!-- الألوان -->
+    <div class="color-span py-3 flex gap-3">
+      <span
+        class="bg-[#b58e68] duration-300 hover:scale-110 ease-in-out cursor-pointer rounded-full w-5 h-5 inline-block"
+      ></span>
+      <span
+        class="bg-black rounded-full duration-300 hover:scale-110 ease-in-out cursor-pointer w-5 h-5 inline-block"
+      ></span>
+      <span
+        class="bg-[#784e39] duration-300 hover:scale-110 ease-in-out rounded-full cursor-pointer w-5 h-5 inline-block"
+      ></span>
+    </div>
+  </div>
+</div>
+<!-- نهاية الكرت -->
       </div>
     </section>
 
@@ -1204,12 +282,6 @@
           perfect fit.</span
         >
       </p>
-
-      <!-- <p class="md:ml-72 pb-4 ml-14 w-72 md:w-full">
-        fabrics and meticulous attention to detail for lasting comfort and a
-        perfect fit.
-      </p> -->
-
       <p class="lg:mt-5 mt-10 px-14 md:px-40 lg:ml-36">
         Looking for more? Don’t miss out on our other exciting collections for
         <span class="text-red-400 border-b border-red-400">BAGS</span> and
@@ -1465,5 +537,7 @@
         </details>
       </div>
     </footer>
+    <script src="./prouduct.js"></script>
+    <script src="./main.js"></script>
   </body>
 </html>
