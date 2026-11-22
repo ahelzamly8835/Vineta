@@ -3,7 +3,7 @@
 Responsive multi-page website built using HTML and Tailwind CSS with a clean and modern design.
 
 ## Live Demo
-https://vineta-duckanoo-a74e66.netlify.app/
+https://ecommerce-vineta.vercel.app/
 
 ## Pages
 - Home
